@@ -4,6 +4,7 @@
 
 #include "AssetRegistry/AssetData.h"
 #include "Core/CameraVariableAssets.h"
+#include "Core/CameraVariableTable.h"
 #include "GameplayCameras.h"
 #include "UObject/AssetRegistryTagsContext.h"
 #include "UObject/ObjectRedirector.h"
